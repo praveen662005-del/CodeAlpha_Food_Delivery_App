@@ -49,4 +49,10 @@ Organization: CodeAlpha
 
 Category: Frontend Development
 
-Purpose: Internship Task
+Purpose: Internship Task                                                                                                                                            
+🌐 Live Demo
+
+🚀 Live Website: https://food-delivery-app-design-two.vercel.app/
+
+Platform: Vercel
+Repository: CodeAlpha_Food_Delivery_App
