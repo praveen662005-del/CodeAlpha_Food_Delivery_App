@@ -1,0 +1,10 @@
+{
+  "description": "Streamline food ordering with a user-friendly interface that connects customers to local restaurants, ensuring quick delivery and easy meal choices.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
